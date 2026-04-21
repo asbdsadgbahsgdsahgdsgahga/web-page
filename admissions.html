@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admissions - My College</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1><i class="fas fa-graduation-cap"></i> My College</h1>
+            <p class="tagline">Empowering Students for a Brighter Future</p>
+            <nav>
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="about.html"><i class="fas fa-info-circle"></i> About</a></li>
+                    <li><a href="courses.html"><i class="fas fa-book"></i> Courses</a></li>
+                    <li><a href="admissions.html" class="active"><i class="fas fa-user-plus"></i> Admissions</a></li>
+                    <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero admissions-hero">
+            <div class="hero-content">
+                <h2>Join Our Community</h2>
+                <p>Take the first step towards your future. Apply to My College today!</p>
+            </div>
+        </section>
+
+        <section class="admissions-info">
+            <h2>Admission Requirements</h2>
+            <div class="requirements-grid">
+                <div class="requirement-card">
+                    <i class="fas fa-file-alt"></i>
+                    <h3>Application Form</h3>
+                    <p>Complete online application with personal information and program selection</p>
+                </div>
+                <div class="requirement-card">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>High School Diploma</h3>
+                    <p>Official transcripts from accredited high school or equivalent</p>
+                </div>
+                <div class="requirement-card">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>GPA Requirements</h3>
+                    <p>Minimum 3.0 GPA for most programs (2.5 for some programs)</p>
+                </div>
+                <div class="requirement-card">
+                    <i class="fas fa-pencil-alt"></i>
+                    <h3>Standardized Tests</h3>
+                    <p>SAT or ACT scores (optional for some programs)</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="application-form">
+            <h2>Application Form</h2>
+            <form id="admissionForm">
+                <div class="form-group">
+                    <label for="firstName">First Name *</label>
+                    <input type="text" id="firstName" name="firstName" required>
+                </div>
+                <div class="form-group">
+                    <label for="lastName">Last Name *</label>
+                    <input type="text" id="lastName" name="lastName" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+                <div class="form-group">
+                    <label for="program">Desired Program *</label>
+                    <select id="program" name="program" required>
+                        <option value="">Select a Program</option>
+                        <option value="computer-science">Computer Science</option>
+                        <option value="business-administration">Business Administration</option>
+                        <option value="engineering">Engineering</option>
+                        <option value="arts-humanities">Arts & Humanities</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="startTerm">Start Term *</label>
+                    <select id="startTerm" name="startTerm" required>
+                        <option value="">Select Term</option>
+                        <option value="fall-2025">Fall 2025</option>
+                        <option value="spring-2026">Spring 2026</option>
+                        <option value="summer-2026">Summer 2026</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Why do you want to attend My College?</label>
+                    <textarea id="message" name="message" rows="4"></textarea>
+                </div>
+                <button type="submit" class="btn-primary">Submit Application</button>
+            </form>
+            <div id="formResponse"></div>
+        </section>
+
+        <section class="important-dates">
+            <h2>Important Dates</h2>
+            <div class="dates-grid">
+                <div class="date-card">
+                    <h3>Fall 2025</h3>
+                    <p><strong>Application Deadline:</strong> July 15, 2025</p>
+                    <p><strong>Classes Start:</strong> September 2, 2025</p>
+                </div>
+                <div class="date-card">
+                    <h3>Spring 2026</h3>
+                    <p><strong>Application Deadline:</strong> December 1, 2025</p>
+                    <p><strong>Classes Start:</strong> January 20, 2026</p>
+                </div>
+                <div class="date-card">
+                    <h3>Summer 2026</h3>
+                    <p><strong>Application Deadline:</strong> April 15, 2026</p>
+                    <p><strong>Classes Start:</strong> June 1, 2026</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="financial-aid">
+            <h2>Financial Aid & Scholarships</h2>
+            <div class="aid-grid">
+                <div class="aid-card">
+                    <i class="fas fa-dollar-sign"></i>
+                    <h3>Merit Scholarships</h3>
+                    <p>Up to $10,000 per year based on academic excellence</p>
+                </div>
+                <div class="aid-card">
+                    <i class="fas fa-handshake"></i>
+                    <h3>Need-Based Aid</h3>
+                    <p>Financial assistance for qualified students</p>
+                </div>
+                <div class="aid-card">
+                    <i class="fas fa-users"></i>
+                    <h3>Work-Study Programs</h3>
+                    <p>On-campus employment opportunities</p>
+                </div>
+                <div class="aid-card">
+                    <i class="fas fa-globe"></i>
+                    <h3>International Scholarships</h3>
+                    <p>Special programs for international students</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>My College</h3>
+                <p>Empowering students for a brighter future since 1990.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="courses.html">Programs</a></li>
+                    <li><a href="admissions.html">Admissions</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                <p><i class="fas fa-envelope"></i> info@mycollege.edu</p>
+                <p><i class="fas fa-map-marker-alt"></i> 123 College Ave, City, State</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 My College. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html> 

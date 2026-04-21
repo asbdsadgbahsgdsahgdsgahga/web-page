@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My College - Empowering Future Leaders</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1><i class="fas fa-graduation-cap"></i> My College</h1>
+            <p class="tagline">Empowering Students for a Brighter Future</p>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="about.html"><i class="fas fa-info-circle"></i> About</a></li>
+                    <li><a href="courses.html"><i class="fas fa-book"></i> Courses</a></li>
+                    <li><a href="admissions.html"><i class="fas fa-user-plus"></i> Admissions</a></li>
+                    <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Your Journey to Success Starts Here</h2>
+                <p>Join thousands of students who have transformed their lives through quality education, innovative programs, and a supportive community.</p>
+                <div class="cta-buttons">
+                    <button class="btn-primary" onclick="scrollToSection('admissions')">Apply Now</button>
+                    <button class="btn-secondary" onclick="scrollToSection('courses')">Explore Programs</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats">
+            <div class="stat-item">
+                <i class="fas fa-users"></i>
+                <h3>15,000+</h3>
+                <p>Students Enrolled</p>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-trophy"></i>
+                <h3>95%</h3>
+                <p>Graduation Rate</p>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-briefcase"></i>
+                <h3>90%</h3>
+                <p>Employment Rate</p>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-globe"></i>
+                <h3>50+</h3>
+                <p>Countries Represented</p>
+            </div>
+        </section>
+
+        <!-- Programs Preview -->
+        <section id="courses" class="programs">
+            <h2>Popular Programs</h2>
+            <div class="program-grid">
+                <div class="program-card">
+                    <i class="fas fa-laptop-code"></i>
+                    <h3>Computer Science</h3>
+                    <p>Learn cutting-edge technology and programming skills</p>
+                    <button class="btn-outline" onclick="window.location.href='courses.html'">Learn More</button>
+                </div>
+                <div class="program-card">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>Business Administration</h3>
+                    <p>Develop leadership and management expertise</p>
+                    <button class="btn-outline" onclick="window.location.href='courses.html'">Learn More</button>
+                </div>
+                <div class="program-card">
+                    <i class="fas fa-cogs"></i>
+                    <h3>Engineering</h3>
+                    <p>Build the future with innovative engineering solutions</p>
+                    <button class="btn-outline" onclick="window.location.href='courses.html'">Learn More</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials">
+            <h2>What Our Students Say</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"My College provided me with the skills and confidence to pursue my dreams. The faculty is amazing!"</p>
+                    <div class="student-info">
+                        <strong>Sarah Johnson</strong>
+                        <span>Computer Science Graduate</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"The hands-on learning approach and industry connections helped me land my dream job."</p>
+                    <div class="student-info">
+                        <strong>Michael Chen</strong>
+                        <span>Business Administration</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Campus Life -->
+        <section class="campus-life">
+            <h2>Campus Life</h2>
+            <div class="campus-grid">
+                <div class="campus-item">
+                    <i class="fas fa-users"></i>
+                    <h3>Student Clubs</h3>
+                    <p>Join 50+ student organizations</p>
+                </div>
+                <div class="campus-item">
+                    <i class="fas fa-dumbbell"></i>
+                    <h3>Sports & Recreation</h3>
+                    <p>State-of-the-art facilities</p>
+                </div>
+                <div class="campus-item">
+                    <i class="fas fa-music"></i>
+                    <h3>Arts & Culture</h3>
+                    <p>Express your creativity</p>
+                </div>
+                <div class="campus-item">
+                    <i class="fas fa-globe"></i>
+                    <h3>International Programs</h3>
+                    <p>Study abroad opportunities</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Admissions CTA -->
+        <section id="admissions" class="admissions-cta">
+            <h2>Ready to Start Your Journey?</h2>
+            <p>Join our community of learners and innovators. Apply now for the upcoming semester!</p>
+            <div class="cta-buttons">
+                <button class="btn-primary" onclick="window.location.href='admissions.html'">Apply Now</button>
+                <button class="btn-secondary" onclick="window.location.href='contact.html'">Request Information</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>My College</h3>
+                <p>Empowering students for a brighter future since 1990.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="courses.html">Programs</a></li>
+                    <li><a href="admissions.html">Admissions</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                <p><i class="fas fa-envelope"></i> info@mycollege.edu</p>
+                <p><i class="fas fa-map-marker-alt"></i> 123 College Ave, City, State</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 My College. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html> 
